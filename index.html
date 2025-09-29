@@ -1,14 +1,111 @@
 <!-- definiamo il tipo di pagina -->
 <!DOCTYPE html>
 <html lang="en">
-  <!-- La sezione head contiene tutte le informazioni utili per la gestione della pagina 
+   <!-- La sezione head contiene tutte le informazioni utili per la gestione della pagina 
    titolo della pagina (visualizzabile nella barra del browser); collegamenti ai folgi di stile; metadati, etc -->
   <head>
-    <title>Index of Informatica Applicata Sezione C2 2025-2026</title>
- </head>
+  <title>Index of Informatica Applicata Sezione C2 2025-2026</title>
+  <style> 
+    /* Imposta uno sfondo chiaro e font leggibile */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenitore centrale */
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+/* Titolo principale */
+h1 {
+  text-align: center;
+  color: #343a40;
+}
+
+/* Sottotitolo o frase */
+.subtitle {
+  text-align: center;
+  color: #6c757d;
+  margin-bottom: 30px;
+}
+
+/* Lista dei link */
+ul {
+  list-style-type: none;
+  padding-left: 0;
+  text-align: center;
+}
+
+ul li {
+  margin: 10px 0;
+}
+
+/* Link */
+a {
+  color: #0d6efd;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #343a40;
+  padding: 15px 30px;
+  color: white;
+}
+
+.navbar a {
+  color: #0d6efd;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  display: inline-block; /* Necessario per usare transform */
+  transition: 0.2s ease;
+  text-decoration: none; /* Rimuove l'underline se presente */
+}
+
+.navbar a:hover {
+  transform: scale(1.05);
+}
+
+.nav-left a {
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+.nav-right a {
+  font-size: 0.95em;
+}
+
+  </style>
+  </head>
 <!-- la sezione body contiene la descrizione degli elementi da visualizzare nella pagina e le loro caratteristiche
         non solo testo, link e immagini ma anche la loro disposizione e formattazione -->
   <body>
+      <nav class="navbar">
+    <div class="nav-left">
+      <a href="index.html">Home</a>
+    </div>
+    <div class="nav-right">
+      <a href="#">Calendar</a>
+      <a href="#">Contact Professors</a>
+    </div>
+  </nav>
     <!-- questi elementi vengono chiamati titoli (heading) e il numero associato
          corrisponde al livello -->
     <h1>Index of Informatica Applicata C2 2025-2026</h1>
@@ -24,4 +121,4 @@
     
     <a href="group-projects/index.html">Click here to see the group projects outcomes</a></p>
   </body>
-</html>
+  </html>
